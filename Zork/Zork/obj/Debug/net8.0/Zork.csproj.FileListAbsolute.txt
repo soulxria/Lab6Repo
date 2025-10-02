@@ -1,0 +1,8 @@
+C:\Users\jchen\source\repos\Zork\Zork\bin\Debug\net8.0\Zork.exe
+C:\Users\jchen\source\repos\Zork\Zork\obj\Debug\net8.0\Zork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jchen\source\repos\Zork\Zork\obj\Debug\net8.0\Zork.AssemblyInfoInputs.cache
+C:\Users\jchen\source\repos\Zork\Zork\obj\Debug\net8.0\Zork.AssemblyInfo.cs
+C:\Users\jchen\source\repos\Zork\Zork\obj\Debug\net8.0\Zork.csproj.CoreCompileInputs.cache
+C:\Users\jchen\source\repos\Zork\Zork\obj\Debug\net8.0\Zork.dll
+C:\Users\jchen\source\repos\Zork\Zork\obj\Debug\net8.0\refint\Zork.dll
+C:\Users\jchen\source\repos\Zork\Zork\obj\Debug\net8.0\Zork.pdb
